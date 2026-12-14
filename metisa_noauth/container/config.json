@@ -1,0 +1,10 @@
+{
+  "auth_mode": "none",
+  "single_user_email": "me@metisa.local",
+  "icon_base": "/shared/icons/",
+  "ticket_base": "/ticket/",
+  "board_base": "/board/",
+  "db_base": "/db/",
+  "leaflet_base": "/shared/leaflet/",
+  "feed_allow_private": true
+}

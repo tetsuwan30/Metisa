@@ -1,0 +1,12 @@
+# 使い方： docker compose up -d --build   →   http://localhost:8080/
+# 認証がないので、ポートは自分のPCだけ（127.0.0.1）に公開している。ネットワークに公開するときは、必ず前段で認証（リバースプロキシ等）を付けること。
+services:
+  metisa:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - metisa-data:/var/www/html/data    # Wiki・Ticket・DB・Board・Feedのデータ
+
+volumes:
+  metisa-data:
