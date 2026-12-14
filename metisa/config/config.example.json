@@ -1,0 +1,17 @@
+{
+  "google_client_id": "YOUR_GOOGLE_CLIENT_ID",
+  "google_client_secret": "YOUR_GOOGLE_CLIENT_SECRET",
+  "redirect_uri": "https://YOUR_DOMAIN/index.cgi?action=callback",
+  "session_secret": "REPLACE_WITH_AT_LEAST_32_RANDOM_CHARACTERS",
+  "allowed_emails": [
+    "user@example.com"
+  ],
+  "icon_base": "/shared/icons/",
+  "wiki_permalink_base": "https://YOUR_DOMAIN/wiki/",
+  "ticket_permalink_base": "https://YOUR_DOMAIN/ticket/",
+  "board_permalink_base": "https://YOUR_DOMAIN/board/",
+  "ticket_base": "/ticket/",
+  "board_base": "/board/",
+  "db_base": "/db/",
+  "leaflet_base": "/shared/leaflet/"
+}
