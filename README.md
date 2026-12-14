@@ -17,6 +17,21 @@ Wiki・Ticket・DB・Board・Feed を、ひとつの画面とひとつのアカ�
 
 全アプリ共通の機能：横断検索、通知、ウォッチ、プロフィール、アプリ横断の「最近の更新」、ごみ箱、PC・スマートフォン対応。
 
+### 画面イメージ:Wiki
+<img width="1100" height="760" alt="image" src="https://github.com/user-attachments/assets/1b684426-d69c-4ece-885b-8657f40e0daa" />
+
+### 画面イメージ:Ticket
+<img width="1100" height="500" alt="image" src="https://github.com/user-attachments/assets/6c8c2d3a-46ff-4e0d-b7d3-4aa3abc27867" />
+
+### 画面イメージ:DB
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/1a33a156-05e7-43a6-8d16-5266f4d502bc" />
+
+### 画面イメージ:Board
+<img width="1200" height="760" alt="image" src="https://github.com/user-attachments/assets/dbf5669c-07a4-445b-8f16-cdf27398bfcf" />
+
+### 画面イメージ:Feed
+<img width="1200" height="760" alt="image" src="https://github.com/user-attachments/assets/12e6a490-65d6-4f8c-a8b4-d4f93ab82826" />
+
 ## このリポジトリの構成
 
 | フォルダ | 内容 | 向いている使い方 |
